@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Events жана Таймерлер — Практикалык иш</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- 1-блок: Чычкан жана Жасалма окуялар (click, dblclick, dispatchEvent) -->
+    <div class="card">
+        <h2>1. Чычкан жана dispatchEvent</h2>
+        <button id="clickBtn">Бир же эки жолу бас</button>
+        <button id="autoClickBtn" style="background-color: #188038;">Автоматтык басуу (dispatchEvent)</button>
+        <div class="status-box" id="mouseStatus">Абал: Күтүүдө...</div>
+    </div>
+
+    <!-- 2-блок: Клавиатура жана Форма (keydown, input, change) -->
+    <div class="card">
+        <h2>2. Клавиатура жана Форма</h2>
+        <input type="text" id="textInput" placeholder="Бул жерге текст жазыңыз...">
+        <div class="status-box">
+            <p><strong>input (дароо):</strong> <span id="inputText">-</span></p>
+            <p><strong>change (чыкканда):</strong> <span id="changeText">-</span></p>
+            <p><strong>keydown (акыркы баскыч):</strong> <span id="keyText">-</span></p>
+        </div>
+    </div>
+
+    <!-- 3-блок: Таймерлер (setInterval, clearInterval) -->
+    <div class="card">
+        <h2>3. Секундомер (setInterval)</h2>
+        <div class="timer-display" id="timerDisplay">0 сек.</div>
+        <div class="btn-group">
+            <button id="startTimer">Баштоо</button>
+            <button id="stopTimer" class="danger">Токтотуу</button>
+        </div>
+    </div>
+
+    <!-- 4-блок: Кечиктирүү (setTimeout) -->
+    <div class="card">
+        <h2>4. Кечиктирилген билдирүү (setTimeout)</h2>
+        <button id="timeoutBtn">3 секунддан кийин билдирүү чыгар</button>
+        <div class="status-box" id="timeoutStatus">Баскычты бассаңыз, 3 секунддан кийин жооп келет.</div>
+    </div>
+</div>
+
+<script src="/script.js"></script>
+
+</body>
+</html>
